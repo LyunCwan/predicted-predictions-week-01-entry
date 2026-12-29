@@ -239,7 +239,7 @@ class Bot:
             "side": side,
             "qty": f"{qty:.2f}",
             "type": "limit" if limit else "market",
-            "time_in_force": "gtc" if limit else "ioc",
+            "time_in_force": "gtc" if limit else "day",
         }
         if limit:
             body["limit_price"] = f"{limit:.6f}".rstrip("0").rstrip(".")
